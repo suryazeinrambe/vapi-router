@@ -8,7 +8,7 @@ module.exports = async function handler(req, res) {
     service: 'Zen Hello API',
     description: 'A simple hello world greeting, paid per call via x402.',
     endpoints: {
-      'GET /hello': 'Hello world greeting — $0.005 USDC per call, paid via x402 (Base) by Zen di Raizel.',
+      'GET /hello': 'Hello world greeting — $0.001 USDC per call, paid via x402 (Base) by Zen di Raizel.',
       'GET /health': 'Health check (free).',
       'GET /openapi.json': 'OpenAPI document (free).',
       'GET /.well-known/x402': 'x402 discovery document (free).',
