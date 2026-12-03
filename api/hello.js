@@ -4,7 +4,7 @@
 //  + api/discovery.js + vercel.json), then redeploy. No dependencies, Node runtime.
 //
 // Payable endpoint: GET /hello (rewritten to /api/hello by vercel.json)
-//   $0.005 USDC per call (x402 v2, exact scheme, Base mainnet)
+//   $0.001 USDC per call (x402 v2, exact scheme, Base mainnet)
 //   No payment  -> HTTP 402 with the offer in the JSON body AND the
 //                  base64 PAYMENT-REQUIRED header.
 //   With a valid PAYMENT-SIGNATURE header -> verify + settle via the
@@ -20,7 +20,7 @@ const FACILITATOR = process.env.FACILITATOR || 'https://x402.org/facilitator';
 const PAY_TO = '0x64eee79d896f48cfecb0687d4a68ec64e4e63ff3';
 const ASSET = '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913'; // canonical USDC on Base
 const NETWORK = 'eip155:8453'; // Base mainnet
-const AMOUNT = '5000'; // atomic units (6 decimals) = $0.005 USDC per call
+const AMOUNT = '1000'; // atomic units (6 decimals) = $0.001 USDC per call
 const MAX_TIMEOUT_SECONDS = 120;
 const SERVICE_NAME = 'Zen Hello API';
 // Vercel Hobby functions time out at 10s — keep facilitator calls well inside that.
