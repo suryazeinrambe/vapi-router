@@ -9,7 +9,7 @@ module.exports = async function handler(req, res) {
   res.json({
     x402Version: 2,
     serviceName: 'Zen Hello API',
-    description: 'A simple hello world greeting. GET /hello costs $0.005 USDC (Base) per call via x402.',
+    description: 'A simple hello world greeting. GET /hello costs $0.001 USDC (Base) per call via x402. by Zen di Raizel',
     resource: {
       url: `${base}/hello`,
       description: 'A simple hello world greeting.',
