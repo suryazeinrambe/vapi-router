@@ -9,7 +9,7 @@ module.exports = async function handler(req, res) {
     info: {
       title: 'Zen Hello API',
       version: '1.0.0',
-      description: 'A simple hello world greeting. GET /hello costs $0.005 USDC (Base) per call, paid via x402.',
+      description: 'A simple hello world greeting. GET /hello costs $0.001 USDC (Base) per call, paid via x402.',
     },
     paths: {
       '/hello': {
