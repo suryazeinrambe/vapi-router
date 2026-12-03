@@ -18,7 +18,7 @@ module.exports = async function handler(req, res) {
           'x-payment-info': {
             scheme: 'exact',
             network: 'eip155:8453',
-            amount: '5000',
+            amount: '1000',
             asset: '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913',
             payTo: '0x64eee79d896f48cfecb0687d4a68ec64e4e63ff3',
             maxTimeoutSeconds: 120,
